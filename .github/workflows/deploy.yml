@@ -32,8 +32,8 @@ jobs:
 
       - name: Build
         env:
-          VITE_BASE_PATH: /personal-website/
-          VITE_SITE_URL: https://kburton707.github.io/personal-website
+          VITE_BASE_PATH: /
+          VITE_SITE_URL: https://kburton707.github.io
         run: npm run build
 
       - name: Upload Pages artifact
