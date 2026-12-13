@@ -1,0 +1,87 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+  --color-ivory: #f8f5ef;
+  --color-plum: #392b3d;
+  --color-lavender: #b5a1c0;
+  --color-champagne: #d8c6a8;
+  --color-charcoal: #242124;
+  --color-white: #ffffff;
+  /* Secondary text on ivory/white: 6.5:1 on ivory. */
+  --color-muted: #5b545b;
+
+  --font-serif: 'Cormorant Garamond Variable', 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-sans: 'DM Sans Variable', 'DM Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-sans text-charcoal antialiased;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif;
+    font-weight: 500;
+    line-height: 1.04;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-lavender text-charcoal;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-plum);
+    outline-offset: 4px;
+  }
+}
+
+@layer base {
+  /* On small screens, anchored sections clear the sticky navigation bar. */
+  [id] {
+    scroll-margin-top: 3.5rem;
+  }
+  @media (width >= 64rem) {
+    [id] {
+      scroll-margin-top: 2rem;
+    }
+  }
+}
+
+@layer components {
+  .label {
+    @apply font-sans text-[0.75rem] font-semibold tracking-[0.18em] uppercase;
+  }
+  /* Shared two-column alignment: dates on the left, record on the right. */
+  .row {
+    @apply grid gap-x-8 gap-y-1 md:grid-cols-[9rem_minmax(0,1fr)];
+  }
+  .meta {
+    @apply text-sm text-muted tabular-nums md:pt-1;
+  }
+  .link {
+    @apply text-plum underline decoration-plum/40 decoration-1 underline-offset-4 hover:decoration-plum;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
