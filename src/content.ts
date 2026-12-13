@@ -16,10 +16,12 @@ export const site = {
   cvUrl: '',
 }
 
+const base = import.meta.env.BASE_URL
+
 /** To replace the portrait, see scripts/images.mjs. */
 export const portrait = {
-  src: '/images/portrait-4x5-640.jpg',
-  srcSet: '/images/portrait-4x5-400.webp 400w, /images/portrait-4x5-640.webp 640w',
+  src: `${base}images/portrait-4x5-640.jpg`,
+  srcSet: `${base}images/portrait-4x5-400.webp 400w, ${base}images/portrait-4x5-640.webp 640w`,
   alt: 'Portrait of Kayla Burton smiling, wearing a navy sleeveless top with a gold maple leaf pin and gold necklaces.',
 }
 
@@ -36,11 +38,11 @@ export interface Logo {
 
 /** Official institution logos. Publish only those you have permission to use. */
 export const affiliations: Logo[] = [
-  { src: '/images/logos/mcgill.svg', alt: 'McGill University', width: 171, height: 41, size: 24, background: '#ec1b2e' },
-  { src: '/images/logos/mccall-macbain.png', alt: 'McCall MacBain Scholars', width: 710, height: 165, size: 40 },
-  { src: '/images/logos/wilfrid-laurier.png', alt: 'Wilfrid Laurier University', width: 800, height: 241, size: 36 },
-  { src: '/images/logos/perimeter-institute.svg', alt: 'Perimeter Institute', width: 181, height: 60, size: 36 },
-  { src: '/images/logos/city-of-kitchener.png', alt: 'City of Kitchener', width: 361, height: 258, size: 48 },
+  { src: `${base}images/logos/mcgill.svg`, alt: 'McGill University', width: 171, height: 41, size: 24, background: '#ec1b2e' },
+  { src: `${base}images/logos/mccall-macbain.png`, alt: 'McCall MacBain Scholars', width: 710, height: 165, size: 40 },
+  { src: `${base}images/logos/wilfrid-laurier.png`, alt: 'Wilfrid Laurier University', width: 800, height: 241, size: 36 },
+  { src: `${base}images/logos/perimeter-institute.svg`, alt: 'Perimeter Institute', width: 181, height: 60, size: 36 },
+  { src: `${base}images/logos/city-of-kitchener.png`, alt: 'City of Kitchener', width: 361, height: 258, size: 48 },
 ]
 
 export const biography = [

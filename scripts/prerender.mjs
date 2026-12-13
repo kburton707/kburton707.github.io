@@ -17,7 +17,7 @@ const person = {
   '@type': 'Person',
   name: site.name,
   ...(siteUrl && { url: `${siteUrl}/` }),
-  image: siteUrl + portrait.src,
+  image: siteUrl ? new URL(portrait.src, siteUrl).href : portrait.src,
   jobTitle: 'Neuroscience Graduate Student',
   description: site.description,
   affiliation: { '@type': 'CollegeOrUniversity', name: 'McGill University' },
