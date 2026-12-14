@@ -77,24 +77,14 @@ export default function App() {
             {(site.resumeUrl || site.cvUrl) && (
               <div className="flex flex-col gap-1.5 text-sm">
                 {site.resumeUrl && (
-                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-                    <a href={site.resumeUrl} target="_blank" rel="noopener noreferrer" className="link">
-                      View Resume (PDF)
-                    </a>
-                    <a href={site.resumeUrl} download="Kayla-Burton-Resume.pdf" className="link">
-                      Download
-                    </a>
-                  </div>
+                  <a href={site.resumeUrl} target="_blank" rel="noopener noreferrer" className="link w-fit">
+                    View Resume (PDF)
+                  </a>
                 )}
                 {site.cvUrl && (
-                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-                    <a href={site.cvUrl} target="_blank" rel="noopener noreferrer" className="link">
-                      View CV (PDF)
-                    </a>
-                    <a href={site.cvUrl} download="Kayla-Burton-CV.pdf" className="link">
-                      Download
-                    </a>
-                  </div>
+                  <a href={site.cvUrl} target="_blank" rel="noopener noreferrer" className="link w-fit">
+                    View CV (PDF)
+                  </a>
                 )}
               </div>
             )}
