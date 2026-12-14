@@ -103,10 +103,10 @@ export const communication: Entry[] = [
     dates: '2026',
     title: 'Video Creator and Editor',
     place: 'Perimeter Institute for Theoretical Physics',
+    text: 'Produced video and digital media content, working with researchers, students, and staff to communicate physics research to public audiences.',
     bullets: [
-      'Edited short-form videos generating 17.8M+ combined views (~7.9M on Instagram and 10M on YouTube Shorts).',
+      '17.8M+ combined short-form video views (~7.9M on Instagram and 10M on YouTube Shorts).',
       'Top-performing videos reached 9.6M views on YouTube Shorts and 6.8M on Instagram.',
-      'Produced video and digital media content with researchers, students, and staff to communicate physics research to public audiences.',
     ],
   },
   {
