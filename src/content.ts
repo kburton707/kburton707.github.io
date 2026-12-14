@@ -1,5 +1,7 @@
 /** All the text and links of the landing page. */
 
+const base = import.meta.env.BASE_URL
+
 export const site = {
   name: 'Kayla Burton',
   title: 'Kayla Burton | Neuroscience, Creativity & Community',
@@ -13,10 +15,8 @@ export const site = {
   /** Public contact address. */
   email: 'kayla.burton@mail.mcgill.ca',
   /** Put the PDF in /public/files/ and set e.g. "/files/cv.pdf". Hidden while empty. */
-  cvUrl: '',
+  cvUrl: `${base}files/Kayla-Burton-Resume.pdf`,
 }
-
-const base = import.meta.env.BASE_URL
 
 /** To replace the portrait, see scripts/images.mjs. */
 export const portrait = {

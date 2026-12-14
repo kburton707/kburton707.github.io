@@ -60,23 +60,30 @@ export default function App() {
                   <CopyEmailButton email={creativePortfolio.email} />
                 </li>
               )}
-              {site.cvUrl && (
-                <li>
-                  <a href={site.cvUrl} download className="link">CV (PDF)</a>
-                </li>
-              )}
             </ul>
           </div>
-          <img
-            src={portrait.src}
-            srcSet={portrait.srcSet}
-            sizes="(min-width: 768px) 272px, 224px"
-            alt={portrait.alt}
-            width={640}
-            height={800}
-            fetchPriority="high"
-            className="order-1 h-auto w-56 md:order-2 md:w-full"
-          />
+          <div className="order-1 flex flex-col items-start gap-3 md:order-2">
+            <img
+              src={portrait.src}
+              srcSet={portrait.srcSet}
+              sizes="(min-width: 768px) 272px, 224px"
+              alt={portrait.alt}
+              width={640}
+              height={800}
+              fetchPriority="high"
+              className="h-auto w-56 md:w-full"
+            />
+            {site.cvUrl && (
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+                <a href={site.cvUrl} target="_blank" rel="noopener noreferrer" className="link">
+                  View Resume (PDF)
+                </a>
+                <a href={site.cvUrl} download="Kayla-Burton-Resume.pdf" className="link">
+                  Download
+                </a>
+              </div>
+            )}
+          </div>
         </header>
 
         <Affiliations />
