@@ -14,8 +14,9 @@ export const site = {
   portfolio: 'https://app.notion.com/p/Kayla-Burton-Video-Social-Content-434b0551dcd3805a9e90e7cf28c23990?source=copy_link',
   /** Public contact address. */
   email: 'kayla.burton@mail.mcgill.ca',
-  /** Put the PDF in /public/files/ and set e.g. "/files/cv.pdf". Hidden while empty. */
-  cvUrl: `${base}files/Kayla-Burton-Resume.pdf`,
+  /** Put PDFs in /public/files/. Hidden while empty. */
+  resumeUrl: `${base}files/Kayla-Burton-Resume.pdf`,
+  cvUrl: `${base}files/Kayla-Burton-CV.pdf`,
 }
 
 /** To replace the portrait, see scripts/images.mjs. */
