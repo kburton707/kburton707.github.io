@@ -32,7 +32,12 @@ export default function App() {
           <div className="order-2 md:order-1">
             <h1 className="text-[clamp(3rem,6vw,4.25rem)] text-plum">{site.name}</h1>
             <p className="mt-4 text-lg">MSc Student in Neuroscience, McGill University</p>
-            <p className="text-muted">Integrated Program in Neuroscience · McCall MacBain Scholar (2026)</p>
+            <p className="text-muted">
+              Integrated Program in Neuroscience ·{' '}
+              <ExternalAnchor href="https://mccallmacbainscholars.org/bio/kayla-burton/" className="link">
+                McCall MacBain Scholar (2026)
+              </ExternalAnchor>
+            </p>
             <p className="mt-5 font-serif text-[1.5rem] leading-snug text-plum italic">
               Curious about the mind. Committed to people.
             </p>

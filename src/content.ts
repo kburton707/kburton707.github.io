@@ -29,6 +29,7 @@ export const portrait = {
 export interface Logo {
   src: string
   alt: string
+  href: string
   width: number
   height: number
   /** Rendered height in px, tuned so the marks look equally weighted. */
@@ -39,11 +40,11 @@ export interface Logo {
 
 /** Official institution logos. Publish only those you have permission to use. */
 export const affiliations: Logo[] = [
-  { src: `${base}images/logos/mcgill.svg`, alt: 'McGill University', width: 171, height: 41, size: 24, background: '#ec1b2e' },
-  { src: `${base}images/logos/mccall-macbain.png`, alt: 'McCall MacBain Scholars', width: 710, height: 165, size: 40 },
-  { src: `${base}images/logos/wilfrid-laurier.png`, alt: 'Wilfrid Laurier University', width: 800, height: 241, size: 36 },
-  { src: `${base}images/logos/perimeter-institute.svg`, alt: 'Perimeter Institute', width: 181, height: 60, size: 36 },
-  { src: `${base}images/logos/city-of-kitchener.png`, alt: 'City of Kitchener', width: 361, height: 258, size: 48 },
+  { src: `${base}images/logos/mcgill.svg`, alt: 'McGill University', href: 'https://www.mcgill.ca/', width: 171, height: 41, size: 24, background: '#ec1b2e' },
+  { src: `${base}images/logos/mccall-macbain.png`, alt: 'McCall MacBain Scholars', href: 'https://mccallmacbainscholars.org/', width: 710, height: 165, size: 40 },
+  { src: `${base}images/logos/wilfrid-laurier.png`, alt: 'Wilfrid Laurier University', href: 'https://www.wlu.ca/', width: 800, height: 241, size: 36 },
+  { src: `${base}images/logos/perimeter-institute.svg`, alt: 'Perimeter Institute', href: 'https://perimeterinstitute.ca/', width: 181, height: 60, size: 36 },
+  { src: `${base}images/logos/city-of-kitchener.png`, alt: 'City of Kitchener', href: 'https://www.kitchener.ca/', width: 361, height: 258, size: 48 },
 ]
 
 export const biography = [
