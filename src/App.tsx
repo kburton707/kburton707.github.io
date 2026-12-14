@@ -12,6 +12,7 @@ import {
   creativePortfolio,
   education,
   leadership,
+  lookingAhead,
   portrait,
   press,
   site,
@@ -134,6 +135,10 @@ export default function App() {
               </li>
             ))}
           </ul>
+        </Section>
+
+        <Section id="looking-ahead" title="Looking ahead">
+          <p className="max-w-[68ch]">{lookingAhead}</p>
         </Section>
       </main>
 

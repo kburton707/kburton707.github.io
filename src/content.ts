@@ -49,8 +49,10 @@ export const affiliations: Logo[] = [
 export const biography = [
   'My interests lie at the intersection of human cognition, digital experiences, and mental health. At McGill, I study how social and digital interactions shape memory, attention, and emotion—including how partners’ physiology, movement, and speech align during conversation.',
   'I completed an Honours BSc in Psychology and Neuroscience, with a minor in Chemistry, at Wilfrid Laurier University. My experience also includes science communication, mentorship, and community leadership.',
-  'Looking ahead, my long-term goal is to build on my undergraduate research in digital mental health and AI—designing practical interventions that can be integrated into school boards, workplace training, and everyday settings to help people navigate the negative impacts of AI without fully rejecting a technology that is shaping our future.',
 ]
+
+export const lookingAhead =
+  'My long-term goal is to build on my undergraduate research in digital mental health and AI. I want to design practical interventions that can be integrated into school boards, workplace training, and everyday settings, helping people navigate the negative impacts of AI without fully rejecting a technology that is shaping our future.'
 
 /** One dated line of the academic record. */
 export interface Entry {

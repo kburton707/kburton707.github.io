@@ -8,6 +8,7 @@ const items = [
   { id: 'awards', label: 'Honours' },
   { id: 'leadership', label: 'Leadership' },
   { id: 'media', label: 'Press' },
+  { id: 'looking-ahead', label: 'Looking ahead' },
 ]
 
 /** Tracks which section is currently being read. */
