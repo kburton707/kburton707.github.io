@@ -47,7 +47,7 @@ export const affiliations: Logo[] = [
 ]
 
 export const biography = [
-  'My interests lie at the intersection of human cognition, digital experiences, and mental health. At McGill, I look at how social and digital interactions shape memory, attention, and emotion, including how partners’ physiology, movement, and speech align during conversation.',
+  'My interests lie at the intersection of human cognition, digital experiences, and mental health. At McGill, I look at how social and digital interactions shape memory, attention, and emotion, including how people’s physiology, movement, and speech align during conversation.',
   'I completed an Honours BSc in Psychology and Neuroscience, with a minor in Chemistry, at Wilfrid Laurier University. Outside of my academic work, my background spans science communication, mentorship, and community leadership.',
 ]
 
