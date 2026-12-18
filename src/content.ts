@@ -77,6 +77,10 @@ export const education: Entry[] = [
     title: 'Honours BSc in Psychology and Neuroscience',
     place: 'Wilfrid Laurier University',
     text: 'Minor in Chemistry. My honours thesis explored how digital content influences emotional responses, and how digital literacy education could potentially mitigate negative mental health outcomes.',
+    link: {
+      label: 'Read honours thesis (PDF)',
+      href: `${base}files/Kayla-Burton-Honours-Thesis.pdf`,
+    },
   },
 ]
 
